@@ -83,11 +83,11 @@ const Hero = ({ onVideoLoaded }) => {
         Your browser does not support the video tag.
       </video>
 
-      {/* Hero Content Container — Text & Buttons on Left, Play Button on Right */}
-      <div className="absolute inset-0 z-20 px-6 pb-20 md:pb-[8%] md:px-16 max-w-[1400px] mx-auto flex flex-col md:flex-row justify-end md:justify-between items-start md:items-end text-left w-full">
+      {/* Hero Content Container — Text & Buttons at Top Left */}
+      <div className="absolute inset-0 z-20 px-6 pt-28 md:pt-36 pb-12 md:px-16 max-w-[1400px] mx-auto flex flex-col md:flex-row justify-between items-start text-left w-full pointer-events-none">
         
-        {/* Left Side: Tag, Headline & Action Buttons */}
-        <div className="flex flex-col items-start text-left max-w-xl w-full z-20 mb-8 md:mb-0">
+        {/* Top Left: Tag, Headline & Action Buttons */}
+        <div className="flex flex-col items-start text-left max-w-xl w-full z-20 mb-8 md:mb-0 pointer-events-auto">
 
           {/* Student & Full-Stack Tag */}
           <div 
@@ -136,11 +136,11 @@ const Hero = ({ onVideoLoaded }) => {
           </div>
         </div>
 
-        {/* Right Side: Play Reel Button with Audio Control */}
+        {/* Top Right: Play Reel Button with Audio Control */}
         <div 
           data-aos="zoom-in"
           data-aos-delay="400"
-          className="flex flex-row md:flex-col items-center md:items-end gap-3 cursor-pointer group self-start md:self-auto z-20"
+          className="flex flex-row md:flex-col items-center md:items-end gap-3 cursor-pointer group self-start md:self-auto z-20 pointer-events-auto"
           onClick={toggleVideo}
         >
           <div className="w-12 h-12 md:w-16 md:h-16 rounded-full border border-white/50 bg-black/40 backdrop-blur-md flex justify-center items-center group-hover:scale-110 group-hover:bg-[#FA2A55] transition-all duration-500 shadow-[0_4px_25px_rgba(0,0,0,0.6)] group-hover:shadow-[0_0_35px_rgba(250,42,85,0.8)]">
