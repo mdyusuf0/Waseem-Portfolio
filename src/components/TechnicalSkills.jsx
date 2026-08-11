@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { technicalSkills } from '../data/portfolioData';
 
 const SkillBadge = ({ name }) => (
-  <div className="px-4 py-2 bg-white/5 border border-white/10 rounded-xl text-white text-sm font-semibold tracking-wide hover:bg-[#FA2A55]/20 hover:border-[#FA2A55]/50 hover:text-rose-300 hover:scale-[1.05] hover:shadow-[0_0_15px_rgba(250,42,85,0.3)] transition-all duration-300 cursor-default select-none">
+  <div className="px-4 py-2 bg-white/5 border border-white/10 rounded-xl text-white text-sm font-semibold tracking-wide hover:bg-[#E50914]/20 hover:border-[#E50914]/50 hover:text-red-400 hover:scale-[1.05] hover:shadow-[0_0_15px_rgba(229,9,20,0.3)] transition-all duration-300 cursor-default select-none">
     {name}
   </div>
 );
@@ -11,13 +11,13 @@ const SkillCard = ({ category, index }) => (
   <div 
     data-aos="fade-up"
     data-aos-delay={index * 100}
-    className="bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl p-8 hover:scale-[1.02] hover:border-[#FA2A55]/30 hover:shadow-[0_20px_50px_rgba(250,42,85,0.08)] transition-all duration-500 relative overflow-hidden group"
+    className="bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl p-8 hover:scale-[1.02] hover:border-[#E50914]/30 hover:shadow-[0_20px_50px_rgba(229,9,20,0.08)] transition-all duration-500 relative overflow-hidden group"
   >
     {/* Inner gradient glow */}
-    <div className="absolute -right-8 -top-8 w-24 h-24 bg-[#FA2A55]/10 rounded-full blur-2xl group-hover:bg-[#FA2A55]/20 transition-colors duration-500" />
+    <div className="absolute -right-8 -top-8 w-24 h-24 bg-[#E50914]/10 rounded-full blur-2xl group-hover:bg-[#E50914]/20 transition-colors duration-500" />
     
     <h3 className="text-white text-xl font-black tracking-tight mb-6 pb-3 border-b border-white/10 uppercase flex items-center gap-2">
-      <span className="w-2 h-2 rounded-full bg-[#FA2A55]"></span>
+      <span className="w-2 h-2 rounded-full bg-[#E50914]"></span>
       {category.title}
     </h3>
     <div className="flex flex-wrap gap-3">
@@ -34,8 +34,8 @@ const TechnicalSkills = () => {
   return (
     <section id="expertise" className="bg-[#0a0a0a] pt-24 pb-28 px-6 md:px-12 w-full relative overflow-hidden font-sans">
       {/* Background ambient lighting */}
-      <div className="absolute top-1/4 left-10 w-96 h-96 bg-[#FA2A55]/10 rounded-full blur-[120px] pointer-events-none" />
-      <div className="absolute bottom-1/4 right-10 w-96 h-96 bg-[#FA2A55]/10 rounded-full blur-[120px] pointer-events-none" />
+      <div className="absolute top-1/4 left-10 w-96 h-96 bg-[#E50914]/10 rounded-full blur-[120px] pointer-events-none" />
+      <div className="absolute bottom-1/4 right-10 w-96 h-96 bg-[#E50914]/10 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto relative z-10">
         
@@ -66,20 +66,20 @@ const TechnicalSkills = () => {
               onMouseLeave={() => setActiveNode(null)}
               className={`p-6 rounded-2xl border transition-all duration-500 cursor-pointer ${
                 activeNode === 'frontend' 
-                  ? 'bg-[#FA2A55]/20 border-rose-400 shadow-[0_0_30px_rgba(250,42,85,0.3)] scale-105' 
-                  : 'bg-black/40 border-white/10 hover:border-[#FA2A55]/40'
+                  ? 'bg-[#E50914]/20 border-red-500 shadow-[0_0_30px_rgba(229,9,20,0.3)] scale-105' 
+                  : 'bg-black/40 border-white/10 hover:border-[#E50914]/40'
               }`}
             >
               <div className="flex items-center gap-3 mb-3">
-                <div className="w-10 h-10 rounded-xl bg-[#FA2A55]/20 border border-[#FA2A55]/40 flex items-center justify-center text-rose-400 text-xl font-bold">🎨</div>
+                <div className="w-10 h-10 rounded-xl bg-[#E50914]/20 border border-[#E50914]/40 flex items-center justify-center text-red-500 text-xl font-bold">🎨</div>
                 <h4 className="text-white font-black text-lg">FRONTEND</h4>
               </div>
               <p className="text-white/60 text-xs leading-relaxed mb-3">Responsive user interfaces, state management, and component architecture.</p>
               <div className="flex flex-wrap gap-1.5">
-                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#FA2A55]/20 text-rose-300 rounded border border-[#FA2A55]/30">React</span>
-                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#FA2A55]/20 text-rose-300 rounded border border-[#FA2A55]/30">Next.js</span>
-                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#FA2A55]/20 text-rose-300 rounded border border-[#FA2A55]/30">TypeScript</span>
-                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#FA2A55]/20 text-rose-300 rounded border border-[#FA2A55]/30">Tailwind</span>
+                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#E50914]/20 text-red-400 rounded border border-[#E50914]/30">React</span>
+                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#E50914]/20 text-red-400 rounded border border-[#E50914]/30">Next.js</span>
+                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#E50914]/20 text-red-400 rounded border border-[#E50914]/30">TypeScript</span>
+                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#E50914]/20 text-red-400 rounded border border-[#E50914]/30">Tailwind</span>
               </div>
             </div>
 
@@ -89,19 +89,19 @@ const TechnicalSkills = () => {
               onMouseLeave={() => setActiveNode(null)}
               className={`p-6 rounded-2xl border transition-all duration-500 cursor-pointer ${
                 activeNode === 'backend' 
-                  ? 'bg-[#FA2A55]/20 border-rose-400 shadow-[0_0_30px_rgba(250,42,85,0.3)] scale-105' 
-                  : 'bg-black/40 border-white/10 hover:border-[#FA2A55]/40'
+                  ? 'bg-[#E50914]/20 border-red-500 shadow-[0_0_30px_rgba(229,9,20,0.3)] scale-105' 
+                  : 'bg-black/40 border-white/10 hover:border-[#E50914]/40'
               }`}
             >
               <div className="flex items-center gap-3 mb-3">
-                <div className="w-10 h-10 rounded-xl bg-[#FA2A55]/20 border border-[#FA2A55]/40 flex items-center justify-center text-rose-400 text-xl font-bold">⚙️</div>
+                <div className="w-10 h-10 rounded-xl bg-[#E50914]/20 border border-[#E50914]/40 flex items-center justify-center text-red-500 text-xl font-bold">⚙️</div>
                 <h4 className="text-white font-black text-lg">BACKEND</h4>
               </div>
               <p className="text-white/60 text-xs leading-relaxed mb-3">REST APIs, request routing, middleware, authentication, and logic.</p>
               <div className="flex flex-wrap gap-1.5">
-                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#FA2A55]/20 text-rose-300 rounded border border-[#FA2A55]/30">Node.js</span>
-                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#FA2A55]/20 text-rose-300 rounded border border-[#FA2A55]/30">Express.js</span>
-                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#FA2A55]/20 text-rose-300 rounded border border-[#FA2A55]/30">REST APIs</span>
+                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#E50914]/20 text-red-400 rounded border border-[#E50914]/30">Node.js</span>
+                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#E50914]/20 text-red-400 rounded border border-[#E50914]/30">Express.js</span>
+                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#E50914]/20 text-red-400 rounded border border-[#E50914]/30">REST APIs</span>
               </div>
             </div>
 
@@ -111,19 +111,19 @@ const TechnicalSkills = () => {
               onMouseLeave={() => setActiveNode(null)}
               className={`p-6 rounded-2xl border transition-all duration-500 cursor-pointer ${
                 activeNode === 'database' 
-                  ? 'bg-[#FA2A55]/20 border-rose-400 shadow-[0_0_30px_rgba(250,42,85,0.3)] scale-105' 
-                  : 'bg-black/40 border-white/10 hover:border-[#FA2A55]/40'
+                  ? 'bg-[#E50914]/20 border-red-500 shadow-[0_0_30px_rgba(229,9,20,0.3)] scale-105' 
+                  : 'bg-black/40 border-white/10 hover:border-[#E50914]/40'
               }`}
             >
               <div className="flex items-center gap-3 mb-3">
-                <div className="w-10 h-10 rounded-xl bg-[#FA2A55]/20 border border-[#FA2A55]/40 flex items-center justify-center text-rose-400 text-xl font-bold">🗄️</div>
+                <div className="w-10 h-10 rounded-xl bg-[#E50914]/20 border border-[#E50914]/40 flex items-center justify-center text-red-500 text-xl font-bold">🗄️</div>
                 <h4 className="text-white font-black text-lg">DATABASE</h4>
               </div>
               <p className="text-white/60 text-xs leading-relaxed mb-3">Structured & Document data persistence and query optimization.</p>
               <div className="flex flex-wrap gap-1.5">
-                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#FA2A55]/20 text-rose-300 rounded border border-[#FA2A55]/30">MongoDB</span>
-                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#FA2A55]/20 text-rose-300 rounded border border-[#FA2A55]/30">PostgreSQL</span>
-                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#FA2A55]/20 text-rose-300 rounded border border-[#FA2A55]/30">MySQL</span>
+                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#E50914]/20 text-red-400 rounded border border-[#E50914]/30">MongoDB</span>
+                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#E50914]/20 text-red-400 rounded border border-[#E50914]/30">PostgreSQL</span>
+                <span className="px-2 py-0.5 text-[10px] font-mono bg-[#E50914]/20 text-red-400 rounded border border-[#E50914]/30">MySQL</span>
               </div>
             </div>
           </div>

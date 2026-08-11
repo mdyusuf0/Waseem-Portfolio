@@ -42,12 +42,12 @@ const CursorParticles = () => {
         this.alpha = 1.0;
         this.decay = Math.random() * 0.015 + 0.01;
         
-        // Accent color gradients matching the signature red theme (#FA2A55)
+        // Pure vibrant red particle accents (#E50914)
         const colors = [
-          'rgba(250, 42, 85, ',   // Red Pink (#FA2A55)
-          'rgba(244, 63, 94, ',   // Rose-500
-          'rgba(251, 113, 133, ',  // Rose-400
-          'rgba(253, 164, 175, ',  // Rose-300
+          'rgba(229, 9, 20, ',    // Pure Crimson Red (#E50914)
+          'rgba(220, 38, 38, ',   // Red-600
+          'rgba(239, 68, 68, ',   // Red-500
+          'rgba(248, 113, 113, ',  // Red-400
         ];
         this.color = colors[Math.floor(Math.random() * colors.length)];
       }
@@ -68,7 +68,7 @@ const CursorParticles = () => {
         ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
         ctx.fillStyle = this.color + this.alpha + ')';
         ctx.shadowBlur = 4;
-        ctx.shadowColor = 'rgba(250, 42, 85, 0.4)';
+        ctx.shadowColor = 'rgba(229, 9, 20, 0.4)';
         ctx.fill();
         ctx.restore();
       }
@@ -129,8 +129,8 @@ const CursorParticles = () => {
           mouse.y,
           150
         );
-        gradient.addColorStop(0, 'rgba(250, 42, 85, 0.08)');
-        gradient.addColorStop(0.5, 'rgba(251, 113, 133, 0.03)');
+        gradient.addColorStop(0, 'rgba(229, 9, 20, 0.08)');
+        gradient.addColorStop(0.5, 'rgba(239, 68, 68, 0.03)');
         gradient.addColorStop(1, 'rgba(0, 0, 0, 0)');
         ctx.fillStyle = gradient;
         ctx.beginPath();

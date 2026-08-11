@@ -3,7 +3,7 @@ import { developerJourney, currentlyExploring } from '../data/portfolioData';
 
 const Experience = () => {
   return (
-    <section id="journey" className="bg-[#FA2A55] pt-24 pb-32 px-6 md:px-12 w-full relative overflow-hidden font-sans">
+    <section id="journey" className="bg-[#E50914] pt-24 pb-32 px-6 md:px-12 w-full relative overflow-hidden font-sans">
       
       {/* Torn paper divider at top */}
       <div className="absolute top-0 left-0 w-full pointer-events-none z-10 transform -translate-y-[1px] rotate-180">
@@ -19,7 +19,7 @@ const Experience = () => {
           <h2 className="text-4xl md:text-5xl font-black text-black mb-4 tracking-tight uppercase">
             Developer Journey
           </h2>
-          <p className="text-rose-950 text-base md:text-lg font-bold max-w-lg mx-auto">
+          <p className="text-red-950 text-base md:text-lg font-bold max-w-lg mx-auto">
             Honest presentation of computer science coursework, self-directed full-stack development, and technologies currently being explored.
           </p>
         </div>
@@ -40,10 +40,10 @@ const Experience = () => {
                 className="bg-black/25 backdrop-blur-md border border-white/10 rounded-2xl p-5 hover:bg-black/35 hover:scale-[1.02] transition-all duration-300 flex justify-between items-center group"
               >
                 <div>
-                  <span className="text-[10px] font-mono text-rose-300 uppercase tracking-widest block mb-1">{tech.category}</span>
-                  <h4 className="text-white font-bold text-base group-hover:text-rose-200 transition-colors">{tech.title}</h4>
+                  <span className="text-[10px] font-mono text-red-300 uppercase tracking-widest block mb-1">{tech.category}</span>
+                  <h4 className="text-white font-bold text-base group-hover:text-red-200 transition-colors">{tech.title}</h4>
                 </div>
-                <span className="text-xs font-mono px-2.5 py-1 rounded-full bg-rose-500/25 border border-rose-500/30 text-white font-bold">
+                <span className="text-xs font-mono px-2.5 py-1 rounded-full bg-red-500/25 border border-red-500/30 text-white font-bold">
                   {tech.level}
                 </span>
               </div>
@@ -62,15 +62,15 @@ const Experience = () => {
               key={item.phase}
               data-aos="fade-up"
               data-aos-delay={idx * 150}
-              className="bg-black/25 backdrop-blur-md border border-white/10 rounded-3xl p-6 md:p-8 hover:bg-black/35 hover:shadow-[0_20px_50px_rgba(250,42,85,0.15)] hover:border-rose-500/20 transition-all duration-500"
+              className="bg-black/25 backdrop-blur-md border border-white/10 rounded-3xl p-6 md:p-8 hover:bg-black/35 hover:shadow-[0_20px_50px_rgba(229,9,20,0.15)] hover:border-red-500/20 transition-all duration-500"
             >
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4 pb-4 border-b border-white/10">
                 <div>
-                  <span className="text-rose-300 text-xs font-mono font-bold uppercase tracking-wider block mb-1">
+                  <span className="text-red-300 text-xs font-mono font-bold uppercase tracking-wider block mb-1">
                     {item.phase}
                   </span>
                   <h4 className="text-white text-2xl font-black tracking-tight">{item.role}</h4>
-                  <p className="text-rose-200 text-sm font-bold">{item.organization}</p>
+                  <p className="text-red-200 text-sm font-bold">{item.organization}</p>
                 </div>
                 <span className="text-xs font-mono font-bold text-white/80 bg-white/10 px-3 py-1.5 rounded-full border border-white/10 self-start md:self-auto">
                   🗓️ {item.duration}
@@ -85,7 +85,7 @@ const Experience = () => {
                 {item.tech.map((t) => (
                   <span 
                     key={t}
-                    className="px-3 py-1.5 text-xs font-mono font-bold text-white bg-white/5 rounded-full border border-white/10 hover:bg-rose-500/20 transition-all duration-300 cursor-default"
+                    className="px-3 py-1.5 text-xs font-mono font-bold text-white bg-white/5 rounded-full border border-white/10 hover:bg-red-500/20 transition-all duration-300 cursor-default"
                   >
                     {t}
                   </span>

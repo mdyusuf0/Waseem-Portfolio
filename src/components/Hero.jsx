@@ -83,7 +83,7 @@ const Hero = ({ onVideoLoaded }) => {
         Your browser does not support the video tag.
       </video>
 
-      {/* Hero Content Container — Moved Down Slightly (pt-36 md:pt-44) */}
+      {/* Hero Content Container — Placed comfortably down below header */}
       <div className="absolute inset-0 z-20 px-6 pt-36 md:pt-44 pb-12 md:px-16 max-w-[1400px] mx-auto flex flex-col md:flex-row justify-between items-start text-left w-full pointer-events-none">
         
         {/* Left Side: Tag, Headline & Action Buttons */}
@@ -92,7 +92,7 @@ const Hero = ({ onVideoLoaded }) => {
           {/* Student & Full-Stack Tag */}
           <div 
             data-aos="fade-down"
-            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FA2A55] border border-rose-400 text-white text-[11px] font-mono font-semibold mb-4 backdrop-blur-md shadow-[0_4px_16px_rgba(250,42,85,0.4)]"
+            className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#E50914] border border-red-500 text-white text-[11px] font-mono font-semibold mb-4 backdrop-blur-md shadow-[0_4px_16px_rgba(229,9,20,0.4)]"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-white animate-ping" />
             Computer Science Student & Developer
@@ -143,7 +143,7 @@ const Hero = ({ onVideoLoaded }) => {
           className="flex flex-row md:flex-col items-center md:items-end gap-3 cursor-pointer group self-start md:self-auto z-20 pointer-events-auto"
           onClick={toggleVideo}
         >
-          <div className="w-12 h-12 md:w-16 md:h-16 rounded-full border border-white/50 bg-black/40 backdrop-blur-md flex justify-center items-center group-hover:scale-110 group-hover:bg-[#FA2A55] transition-all duration-500 shadow-[0_4px_25px_rgba(0,0,0,0.6)] group-hover:shadow-[0_0_35px_rgba(250,42,85,0.8)]">
+          <div className="w-12 h-12 md:w-16 md:h-16 rounded-full border border-white/50 bg-black/40 backdrop-blur-md flex justify-center items-center group-hover:scale-110 group-hover:bg-[#E50914] transition-all duration-500 shadow-[0_4px_25px_rgba(0,0,0,0.6)] group-hover:shadow-[0_0_35px_rgba(229,9,20,0.8)]">
             {!isPlaying ? (
               // Play Icon
               <svg className="w-5 h-5 md:w-7 md:h-7 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24">
@@ -161,7 +161,7 @@ const Hero = ({ onVideoLoaded }) => {
               {!isPlaying ? "Play Reel with Sound" : "Pause Reel"}
             </span>
             {isPlaying && (
-              <span className="text-rose-400 text-[9px] font-mono tracking-wider animate-pulse drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
+              <span className="text-red-500 text-[9px] font-mono font-bold tracking-wider animate-pulse drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]">
                 🔊 Sound Active
               </span>
             )}
@@ -178,7 +178,7 @@ const Hero = ({ onVideoLoaded }) => {
         <div className="animate-bounce flex flex-col items-center gap-1 opacity-80">
           <span className="text-[10px] font-mono tracking-widest text-white/70 uppercase drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]">Scroll</span>
           <svg 
-            className="w-5 h-5 text-[#FA2A55] drop-shadow-[0_0_8px_rgba(250,42,85,0.8)]" 
+            className="w-5 h-5 text-[#E50914] drop-shadow-[0_0_8px_rgba(229,9,20,0.8)]" 
             fill="none" 
             strokeLinecap="round" 
             strokeLinejoin="round" 

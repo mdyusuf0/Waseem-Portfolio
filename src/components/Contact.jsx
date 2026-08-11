@@ -87,7 +87,7 @@ const Contact = () => {
       <div className="relative z-10 w-full flex justify-end items-end">
         <div 
           data-aos="fade-up"
-          className="bg-[#FA2A55] w-full md:w-[85%] lg:w-[75%] p-8 md:p-16 text-white flex flex-col justify-between"
+          className="bg-[#E50914] w-full md:w-[85%] lg:w-[75%] p-8 md:p-16 text-white flex flex-col justify-between"
         >
           <div className="flex flex-col sm:flex-row justify-between items-start gap-8 mb-12">
             <div className="text-xs font-bold tracking-[0.2em] uppercase opacity-90">
@@ -178,7 +178,7 @@ const Contact = () => {
                         ? 'bg-green-600 border-green-500 text-white shadow-[0_0_20px_rgba(22,163,74,0.4)]'
                         : status === 'error'
                         ? 'bg-rose-800 border-rose-700 text-white'
-                        : 'hover:bg-white hover:text-[#FA2A55]'
+                        : 'hover:bg-white hover:text-[#E50914]'
                     }`}
                   >
                     {status === 'sending' ? (

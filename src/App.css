@@ -1,12 +1,12 @@
 /* Custom Utility Classes & Animations for Waseem Portfolio */
 
 .glow-card {
-  box-shadow: 0 0 25px rgba(250, 42, 85, 0.08);
+  box-shadow: 0 0 25px rgba(229, 9, 20, 0.08);
   transition: all 0.4s ease;
 }
 
 .glow-card:hover {
-  box-shadow: 0 0 35px rgba(250, 42, 85, 0.2);
+  box-shadow: 0 0 35px rgba(229, 9, 20, 0.2);
 }
 
 .glass-panel {

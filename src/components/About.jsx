@@ -52,7 +52,7 @@ const MongoIcon = () => (
 
 const About = () => {
   return (
-    <section id="about" className="bg-[#FA2A55] pt-20 pb-40 px-6 md:px-12 w-full relative overflow-hidden font-sans">
+    <section id="about" className="bg-[#E50914] pt-20 pb-40 px-6 md:px-12 w-full relative overflow-hidden font-sans">
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row gap-16 items-start relative z-20">
         
         {/* Left Side: ID Lanyard Badge */}
@@ -81,7 +81,7 @@ const About = () => {
                 />
                 <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-3 text-center">
                   <p className="text-white text-base font-black tracking-wide">WASEEM</p>
-                  <p className="text-rose-400 text-[10px] font-mono uppercase tracking-widest">Full-Stack Dev</p>
+                  <p className="text-red-400 text-[10px] font-mono font-bold uppercase tracking-widest">Full-Stack Dev</p>
                 </div>
               </div>
             </div>
@@ -92,27 +92,27 @@ const About = () => {
         <div data-aos="fade-left" data-aos-delay="200" className="flex-1 text-white mt-8 md:mt-0 relative z-20">
           <h2 className="text-4xl md:text-5xl font-black text-black mb-4">{aboutContent.heading}</h2>
           <p 
-            className="text-lg font-bold mb-10 leading-relaxed max-w-3xl text-rose-50"
+            className="text-lg font-bold mb-10 leading-relaxed max-w-3xl text-red-50"
             dangerouslySetInnerHTML={{ __html: aboutContent.bio }}
           />
 
           {/* Key Developer Focus Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
-            <div className="bg-black/20 border border-white/20 rounded-2xl p-5 backdrop-blur-md">
+            <div className="bg-black/25 border border-white/20 rounded-2xl p-5 backdrop-blur-md">
               <span className="text-white text-xl mb-1 block">⚡</span>
               <h3 className="text-white font-black text-sm mb-1 uppercase tracking-wide">Full-Stack Engineering</h3>
-              <p className="text-rose-100 text-xs font-medium leading-relaxed">Designing clean client UIs backed by RESTful API controllers and structured database models.</p>
+              <p className="text-red-100 text-xs font-medium leading-relaxed">Designing clean client UIs backed by RESTful API controllers and structured database models.</p>
             </div>
-            <div className="bg-black/20 border border-white/20 rounded-2xl p-5 backdrop-blur-md">
+            <div className="bg-black/25 border border-white/20 rounded-2xl p-5 backdrop-blur-md">
               <span className="text-white text-xl mb-1 block">🌱</span>
               <h3 className="text-white font-black text-sm mb-1 uppercase tracking-wide">Continuous Exploration</h3>
-              <p className="text-rose-100 text-xs font-medium leading-relaxed">Continuously adopting modern frameworks, TypeScript architecture, and cloud tooling.</p>
+              <p className="text-red-100 text-xs font-medium leading-relaxed">Continuously adopting modern frameworks, TypeScript architecture, and cloud tooling.</p>
             </div>
           </div>
 
           {/* Technology Icons Row */}
           <div>
-            <h4 className="text-xs font-mono font-bold text-rose-950 uppercase tracking-widest mb-4">Core Technology Ecosystem:</h4>
+            <h4 className="text-xs font-mono font-bold text-red-950 uppercase tracking-widest mb-4">Core Technology Ecosystem:</h4>
             <div className="flex items-center gap-6 md:gap-8 flex-wrap">
               <ReactIcon />
               <NextIcon />

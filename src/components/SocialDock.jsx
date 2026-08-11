@@ -27,14 +27,14 @@ const SocialDock = () => {
       <div 
         data-aos="fade-right"
         data-aos-delay="600"
-        className="hidden lg:flex flex-col gap-6 fixed left-6 top-1/2 -translate-y-1/2 z-50 bg-[#0f0d13]/60 backdrop-blur-md border border-white/10 p-4 rounded-full shadow-[0_8px_32px_rgba(250,42,85,0.15)] items-center"
+        className="hidden lg:flex flex-col gap-6 fixed left-6 top-1/2 -translate-y-1/2 z-50 bg-[#0f0d13]/60 backdrop-blur-md border border-white/10 p-4 rounded-full shadow-[0_8px_32px_rgba(229,9,20,0.15)] items-center"
       >
         {socialLinks.github && (
           <a 
             href={socialLinks.github} 
             target="_blank" 
             rel="noopener noreferrer" 
-            className="text-white/60 hover:text-[#FA2A55] transition-all duration-300 transform hover:scale-125"
+            className="text-white/60 hover:text-[#E50914] transition-all duration-300 transform hover:scale-125"
             aria-label="GitHub"
           >
             <GitHubIcon />
@@ -45,7 +45,7 @@ const SocialDock = () => {
             href={socialLinks.linkedin} 
             target="_blank" 
             rel="noopener noreferrer" 
-            className="text-white/60 hover:text-[#FA2A55] transition-all duration-300 transform hover:scale-125"
+            className="text-white/60 hover:text-[#E50914] transition-all duration-300 transform hover:scale-125"
             aria-label="LinkedIn"
           >
             <LinkedInIcon />
@@ -54,7 +54,7 @@ const SocialDock = () => {
         {socialLinks.email && (
           <a 
             href={`mailto:${socialLinks.email}`} 
-            className="text-white/60 hover:text-[#FA2A55] transition-all duration-300 transform hover:scale-125"
+            className="text-white/60 hover:text-[#E50914] transition-all duration-300 transform hover:scale-125"
             aria-label="Email"
           >
             <EmailIcon />
@@ -64,14 +64,14 @@ const SocialDock = () => {
 
       {/* Mobile Floating Bottom Dock */}
       <div 
-        className="flex lg:hidden flex-row justify-around items-center gap-6 fixed bottom-6 left-1/2 -translate-x-1/2 z-[99] bg-[#0f0d13]/90 backdrop-blur-lg border border-white/15 px-8 py-3.5 rounded-full shadow-[0_8px_32px_rgba(250,42,85,0.25)] w-[85%] max-w-[280px] transition-all duration-300"
+        className="flex lg:hidden flex-row justify-around items-center gap-6 fixed bottom-6 left-1/2 -translate-x-1/2 z-[99] bg-[#0f0d13]/90 backdrop-blur-lg border border-white/15 px-8 py-3.5 rounded-full shadow-[0_8px_32px_rgba(229,9,20,0.25)] w-[85%] max-w-[280px] transition-all duration-300"
       >
         {socialLinks.github && (
           <a 
             href={socialLinks.github} 
             target="_blank" 
             rel="noopener noreferrer" 
-            className="text-white/70 hover:text-[#FA2A55] transition-all active:scale-95 p-1"
+            className="text-white/70 hover:text-[#E50914] transition-all active:scale-95 p-1"
             aria-label="GitHub"
           >
             <GitHubIcon />
@@ -82,7 +82,7 @@ const SocialDock = () => {
             href={socialLinks.linkedin} 
             target="_blank" 
             rel="noopener noreferrer" 
-            className="text-white/70 hover:text-[#FA2A55] transition-all active:scale-95 p-1"
+            className="text-white/70 hover:text-[#E50914] transition-all active:scale-95 p-1"
             aria-label="LinkedIn"
           >
             <LinkedInIcon />
@@ -91,7 +91,7 @@ const SocialDock = () => {
         {socialLinks.email && (
           <a 
             href={`mailto:${socialLinks.email}`} 
-            className="text-white/70 hover:text-[#FA2A55] transition-all active:scale-95 p-1"
+            className="text-white/70 hover:text-[#E50914] transition-all active:scale-95 p-1"
             aria-label="Email"
           >
             <EmailIcon />

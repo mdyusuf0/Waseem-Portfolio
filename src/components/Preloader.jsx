@@ -35,7 +35,7 @@ const Preloader = ({ isHeroVideoLoaded }) => {
           initial={{ y: 0 }}
           exit={{ y: "-100%" }}
           transition={{ duration: 1.2, ease: [0.76, 0, 0.24, 1] }}
-          className="fixed inset-0 w-full h-screen bg-[#FA2A55] z-[100000] flex items-center justify-center"
+          className="fixed inset-0 w-full h-screen bg-[#E50914] z-[100000] flex items-center justify-center"
         >
           {/* Logo Container */}
           <motion.div 
@@ -44,8 +44,8 @@ const Preloader = ({ isHeroVideoLoaded }) => {
             className="relative text-5xl md:text-7xl font-black tracking-tighter"
           >
             {/* Background text (unfilled state) */}
-            <div className="text-rose-950/30 font-sans select-none">
-              {personalInfo.brandName}<span className="text-rose-950/30">.</span>
+            <div className="text-red-950/30 font-sans select-none">
+              {personalInfo.brandName}<span className="text-red-950/30">.</span>
             </div>
 
             {/* Foreground text (water fill state) */}

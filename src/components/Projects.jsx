@@ -7,9 +7,9 @@ const FullStackVisualizer = () => (
     {/* Browser Bar */}
     <div className="bg-zinc-900 px-4 py-2.5 border-b border-white/10 flex items-center justify-between">
       <div className="flex items-center gap-2">
-        <div className="w-3 h-3 rounded-full bg-rose-500/80"></div>
-        <div className="w-3 h-3 rounded-full bg-amber-500/80"></div>
-        <div className="w-3 h-3 rounded-full bg-emerald-500/80"></div>
+        <div className="w-3 h-3 rounded-full bg-red-500"></div>
+        <div className="w-3 h-3 rounded-full bg-amber-500"></div>
+        <div className="w-3 h-3 rounded-full bg-emerald-500"></div>
       </div>
       <div className="px-3 py-1 bg-black/60 rounded-full border border-white/10 text-zinc-400 text-[10px] flex items-center gap-2">
         <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
@@ -20,14 +20,14 @@ const FullStackVisualizer = () => (
     
     {/* Dashboard Conceptual Interface */}
     <div className="p-5 grid grid-cols-1 sm:grid-cols-3 gap-3">
-      <div className="bg-zinc-900/90 border border-[#FA2A55]/30 p-3 rounded-xl col-span-2">
+      <div className="bg-zinc-900/90 border border-[#E50914]/30 p-3 rounded-xl col-span-2">
         <div className="flex justify-between items-center mb-2">
-          <span className="text-rose-400 font-bold text-[11px]">API Metrics & Dynamic State</span>
+          <span className="text-red-400 font-bold text-[11px]">API Metrics & Dynamic State</span>
           <span className="text-emerald-400 text-[10px]">HTTP 200 OK</span>
         </div>
         <div className="h-16 flex items-end gap-1.5 pt-2">
           {[40, 65, 30, 85, 95, 60, 75, 90, 100].map((h, i) => (
-            <div key={i} className="flex-1 bg-[#FA2A55]/30 rounded-t border-t border-[#FA2A55]" style={{ height: `${h}%` }}></div>
+            <div key={i} className="flex-1 bg-[#E50914]/30 rounded-t border-t border-[#E50914]" style={{ height: `${h}%` }}></div>
           ))}
         </div>
       </div>
@@ -47,21 +47,21 @@ const FullStackVisualizer = () => (
 const NextTSVisualizer = () => (
   <div className="w-full rounded-2xl bg-zinc-950 border border-white/10 overflow-hidden shadow-2xl font-mono text-xs select-none p-5">
     <div className="flex justify-between items-center mb-4 border-b border-white/10 pb-3">
-      <span className="text-rose-400 font-bold text-[11px]">App Router Architecture</span>
+      <span className="text-red-400 font-bold text-[11px]">App Router Architecture</span>
       <span className="text-zinc-400 text-[10px]">Strict TypeScript Interface</span>
     </div>
     
     <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
-      <div className="p-3 bg-rose-950/30 border border-[#FA2A55]/30 rounded-xl">
-        <span className="text-rose-300 font-bold block mb-1 text-[11px]">Server Component</span>
+      <div className="p-3 bg-red-950/30 border border-[#E50914]/30 rounded-xl">
+        <span className="text-red-300 font-bold block mb-1 text-[11px]">Server Component</span>
         <span className="text-zinc-400 text-[10px]">Async Data Fetching</span>
       </div>
       <div className="p-3 bg-zinc-900 border border-white/10 rounded-xl">
         <span className="text-white font-bold block mb-1 text-[11px]">Client Hydration</span>
         <span className="text-zinc-400 text-[10px]">Interactive UI State</span>
       </div>
-      <div className="p-3 bg-rose-950/30 border border-[#FA2A55]/30 rounded-xl">
-        <span className="text-rose-300 font-bold block mb-1 text-[11px]">PostgreSQL ORM</span>
+      <div className="p-3 bg-red-950/30 border border-[#E50914]/30 rounded-xl">
+        <span className="text-red-300 font-bold block mb-1 text-[11px]">PostgreSQL ORM</span>
         <span className="text-zinc-400 text-[10px]">Typed Queries</span>
       </div>
     </div>
@@ -72,7 +72,7 @@ const NextTSVisualizer = () => (
 const APIVisualizer = () => (
   <div className="w-full rounded-2xl bg-zinc-950 border border-white/10 overflow-hidden shadow-2xl font-mono text-xs select-none p-5">
     <div className="flex justify-between items-center mb-4 border-b border-white/10 pb-3">
-      <span className="text-rose-400 font-bold text-[11px]">REST API Endpoint Controller</span>
+      <span className="text-red-400 font-bold text-[11px]">REST API Endpoint Controller</span>
       <span className="text-zinc-400 text-[10px]">Node.js / Express Engine</span>
     </div>
     
@@ -81,7 +81,7 @@ const APIVisualizer = () => (
         Client Req
       </div>
       <span className="text-zinc-600">→</span>
-      <div className="p-2.5 bg-zinc-900 border border-[#FA2A55]/30 rounded-lg text-rose-400 font-bold flex-1">
+      <div className="p-2.5 bg-zinc-900 border border-[#E50914]/30 rounded-lg text-red-400 font-bold flex-1">
         Express Router
       </div>
       <span className="text-zinc-600">→</span>
@@ -89,7 +89,7 @@ const APIVisualizer = () => (
         Middleware
       </div>
       <span className="text-zinc-600">→</span>
-      <div className="p-2.5 bg-zinc-900 border border-rose-500/30 rounded-lg text-rose-300 font-bold flex-1">
+      <div className="p-2.5 bg-zinc-900 border border-red-500/30 rounded-lg text-red-300 font-bold flex-1">
         JSON Res
       </div>
     </div>
@@ -114,7 +114,7 @@ const ProjectCard = ({ project, aosDelay }) => (
     data-aos-delay={aosDelay}
     className={`relative rounded-3xl p-[1px] group transition-all duration-500 ${
       project.isFlagship 
-        ? 'bg-gradient-to-br from-[#FA2A55]/50 via-white/10 to-rose-500/30 hover:from-[#FA2A55] hover:via-rose-500/30 hover:to-rose-500/60' 
+        ? 'bg-gradient-to-br from-[#E50914]/50 via-white/10 to-red-500/30 hover:from-[#E50914] hover:via-red-500/30 hover:to-red-500/60' 
         : 'bg-white/10 hover:bg-white/20'
     }`}
   >
@@ -127,7 +127,7 @@ const ProjectCard = ({ project, aosDelay }) => (
       <div>
         {/* Header Badges */}
         <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
-          <span className="inline-block text-xs font-bold tracking-widest uppercase text-rose-400 bg-rose-500/10 px-3.5 py-1 rounded-full border border-rose-500/20">
+          <span className="inline-block text-xs font-bold tracking-widest uppercase text-red-400 bg-red-500/10 px-3.5 py-1 rounded-full border border-red-500/20">
             {project.badge}
           </span>
           <span className="text-xs font-mono text-white/50 bg-white/5 px-3 py-1 rounded-full border border-white/10">
@@ -155,11 +155,11 @@ const ProjectCard = ({ project, aosDelay }) => (
 
         {/* Key Features List */}
         <div className="mb-6 bg-black/40 border border-white/10 p-4 rounded-2xl">
-          <span className="text-xs font-mono text-rose-400 font-bold uppercase tracking-wider block mb-2">Key Implementation Highlights:</span>
+          <span className="text-xs font-mono text-red-400 font-bold uppercase tracking-wider block mb-2">Key Implementation Highlights:</span>
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             {project.features.map((feat, i) => (
               <li key={i} className="flex items-center gap-2 text-white/80 text-xs font-medium">
-                <span className="text-rose-400">⚡</span> {feat}
+                <span className="text-red-500">⚡</span> {feat}
               </li>
             ))}
           </ul>
@@ -175,7 +175,7 @@ const ProjectCard = ({ project, aosDelay }) => (
           {project.techTags.map((tag) => (
             <span 
               key={tag}
-              className="px-3 py-1 text-xs font-bold text-white/70 bg-white/5 rounded-full border border-white/10 hover:bg-rose-500/20 hover:border-rose-500/30 hover:text-rose-300 transition-all duration-300 cursor-default"
+              className="px-3 py-1 text-xs font-bold text-white/70 bg-white/5 rounded-full border border-white/10 hover:bg-red-500/20 hover:border-red-500/30 hover:text-red-300 transition-all duration-300 cursor-default"
             >
               {tag}
             </span>
@@ -190,7 +190,7 @@ const ProjectCard = ({ project, aosDelay }) => (
             href={project.links.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#FA2A55] text-white text-xs font-bold hover:bg-rose-600 hover:shadow-[0_0_20px_rgba(250,42,85,0.4)] transition-all duration-300"
+            className="flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#E50914] text-white text-xs font-bold hover:bg-red-600 hover:shadow-[0_0_20px_rgba(229,9,20,0.4)] transition-all duration-300"
           >
             <GitHubIcon />
             View Repository / Code
