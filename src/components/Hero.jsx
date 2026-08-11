@@ -66,7 +66,7 @@ const Hero = ({ onVideoLoaded }) => {
         }}
       />
 
-      {/* Background Video — Full Original Brightness (No Faded Black Gradients) */}
+      {/* Background Video — Full Original Brightness */}
       <video
         ref={videoRef}
         loop
@@ -87,24 +87,27 @@ const Hero = ({ onVideoLoaded }) => {
       <div className="absolute inset-0 z-20 px-6 pb-20 md:pb-[8%] md:px-16 max-w-[1400px] mx-auto flex flex-col md:flex-row justify-end md:justify-between items-start md:items-end text-left w-full">
         
         {/* Left Side: Tag, Headline & Action Buttons */}
-        <div className="flex flex-col items-start text-left max-w-2xl w-full z-20 mb-8 md:mb-0">
+        <div className="flex flex-col items-start text-left max-w-xl w-full z-20 mb-8 md:mb-0">
 
           {/* Student & Full-Stack Tag */}
           <div 
             data-aos="fade-down"
-            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FA2A55] border border-rose-400 text-white text-xs font-mono font-semibold mb-5 backdrop-blur-md shadow-[0_4px_20px_rgba(250,42,85,0.5)]"
+            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FA2A55] border border-rose-400 text-white text-[11px] font-mono font-semibold mb-4 backdrop-blur-md shadow-[0_4px_16px_rgba(250,42,85,0.4)]"
           >
-            <span className="w-2 h-2 rounded-full bg-white animate-ping" />
+            <span className="w-1.5 h-1.5 rounded-full bg-white animate-ping" />
             Computer Science Student & Developer
           </div>
 
-          {/* Headline */}
+          {/* Solid Premium Headline (Refined Smaller Scale) */}
           <h1 
             data-aos="fade-up"
-            className="text-white text-4xl md:text-6xl lg:text-7xl font-black mb-8 tracking-tight leading-[1.1] drop-shadow-[0_4px_16px_rgba(0,0,0,0.9)]"
+            className="text-white text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold mb-6 tracking-tight leading-[1.2] drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]"
+            style={{ fontFamily: "'Outfit', 'Plus Jakarta Sans', sans-serif" }}
           >
-            {heroContent.greeting}, <br /> 
-            <span className="text-transparent [-webkit-text-stroke:1.5px_white] hover:[-webkit-text-stroke:1.5px_#FA2A55] transition-all drop-shadow-[0_4px_16px_rgba(0,0,0,0.9)]">
+            <span className="text-white font-extrabold block mb-1">
+              {heroContent.greeting},
+            </span> 
+            <span className="text-[#FA2A55] font-black block">
               {heroContent.titleHighlight}
             </span>
           </h1>
@@ -112,13 +115,13 @@ const Hero = ({ onVideoLoaded }) => {
           {/* CTA Buttons */}
           <div 
             data-aos="fade-up"
-            data-aos-delay="300"
+            data-aos-delay="200"
             className="flex flex-row flex-wrap items-center justify-start gap-3 w-full"
           >
             {/* Primary Button */}
             <a 
               href={heroContent.ctaPrimary.href}
-              className="px-6 py-3.5 text-xs md:text-sm rounded-full bg-white text-black font-extrabold hover:bg-gray-200 transition-all duration-300 transform hover:scale-105 shadow-[0_4px_25px_rgba(0,0,0,0.6)]"
+              className="px-5 py-3 text-xs md:text-sm rounded-full bg-white text-black font-extrabold hover:bg-gray-200 transition-all duration-300 transform hover:scale-105 shadow-[0_4px_20px_rgba(0,0,0,0.6)]"
             >
               {heroContent.ctaPrimary.text}
             </a>
@@ -126,7 +129,7 @@ const Hero = ({ onVideoLoaded }) => {
             {/* Secondary Button */}
             <a 
               href={heroContent.ctaSecondary.href}
-              className="px-6 py-3.5 text-xs md:text-sm rounded-full bg-black/60 border border-white/60 text-white font-bold hover:bg-white hover:text-black transition-all duration-300 backdrop-blur-md shadow-[0_4px_25px_rgba(0,0,0,0.6)]"
+              className="px-5 py-3 text-xs md:text-sm rounded-full bg-black/60 border border-white/60 text-white font-bold hover:bg-white hover:text-black transition-all duration-300 backdrop-blur-md shadow-[0_4px_20px_rgba(0,0,0,0.6)]"
             >
               {heroContent.ctaSecondary.text}
             </a>
@@ -136,19 +139,19 @@ const Hero = ({ onVideoLoaded }) => {
         {/* Right Side: Play Reel Button with Audio Control */}
         <div 
           data-aos="zoom-in"
-          data-aos-delay="500"
+          data-aos-delay="400"
           className="flex flex-row md:flex-col items-center md:items-end gap-3 cursor-pointer group self-start md:self-auto z-20"
           onClick={toggleVideo}
         >
-          <div className="w-14 h-14 md:w-20 md:h-20 rounded-full border border-white/50 bg-black/40 backdrop-blur-md flex justify-center items-center group-hover:scale-110 group-hover:bg-[#FA2A55] transition-all duration-500 shadow-[0_4px_30px_rgba(0,0,0,0.6)] group-hover:shadow-[0_0_40px_rgba(250,42,85,0.8)]">
+          <div className="w-12 h-12 md:w-16 md:h-16 rounded-full border border-white/50 bg-black/40 backdrop-blur-md flex justify-center items-center group-hover:scale-110 group-hover:bg-[#FA2A55] transition-all duration-500 shadow-[0_4px_25px_rgba(0,0,0,0.6)] group-hover:shadow-[0_0_35px_rgba(250,42,85,0.8)]">
             {!isPlaying ? (
               // Play Icon
-              <svg className="w-6 h-6 md:w-8 md:h-8 text-white ml-1" fill="currentColor" viewBox="0 0 24 24">
+              <svg className="w-5 h-5 md:w-7 md:h-7 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M8 5v14l11-7z" />
               </svg>
             ) : (
               // Pause Icon
-              <svg className="w-6 h-6 md:w-8 md:h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <svg className="w-5 h-5 md:w-7 md:h-7 text-white" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
               </svg>
             )}
@@ -169,7 +172,7 @@ const Hero = ({ onVideoLoaded }) => {
       {/* Animated Scroll Down Indicator */}
       <div 
         data-aos="fade-up"
-        data-aos-delay="700"
+        data-aos-delay="600"
         className="hidden md:block absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 pointer-events-none"
       >
         <div className="animate-bounce flex flex-col items-center gap-1 opacity-80">
