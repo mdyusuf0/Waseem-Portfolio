@@ -83,10 +83,10 @@ const Hero = ({ onVideoLoaded }) => {
         Your browser does not support the video tag.
       </video>
 
-      {/* Hero Content Container — Text & Buttons at Top Left */}
-      <div className="absolute inset-0 z-20 px-6 pt-28 md:pt-36 pb-12 md:px-16 max-w-[1400px] mx-auto flex flex-col md:flex-row justify-between items-start text-left w-full pointer-events-none">
+      {/* Hero Content Container — Moved Down Slightly (pt-36 md:pt-44) */}
+      <div className="absolute inset-0 z-20 px-6 pt-36 md:pt-44 pb-12 md:px-16 max-w-[1400px] mx-auto flex flex-col md:flex-row justify-between items-start text-left w-full pointer-events-none">
         
-        {/* Top Left: Tag, Headline & Action Buttons */}
+        {/* Left Side: Tag, Headline & Action Buttons */}
         <div className="flex flex-col items-start text-left max-w-xl w-full z-20 mb-8 md:mb-0 pointer-events-auto">
 
           {/* Student & Full-Stack Tag */}
@@ -136,7 +136,7 @@ const Hero = ({ onVideoLoaded }) => {
           </div>
         </div>
 
-        {/* Top Right: Play Reel Button with Audio Control */}
+        {/* Right Side: Play Reel Button with Audio Control */}
         <div 
           data-aos="zoom-in"
           data-aos-delay="400"
