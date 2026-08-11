@@ -98,7 +98,7 @@ const Hero = ({ onVideoLoaded }) => {
             Computer Science Student & Developer
           </div>
 
-          {/* Solid Premium Headline (Refined Smaller Scale) */}
+          {/* Solid Pure White Headline */}
           <h1 
             data-aos="fade-up"
             className="text-white text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold mb-6 tracking-tight leading-[1.2] drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]"
@@ -107,7 +107,7 @@ const Hero = ({ onVideoLoaded }) => {
             <span className="text-white font-extrabold block mb-1">
               {heroContent.greeting},
             </span> 
-            <span className="text-[#FA2A55] font-black block">
+            <span className="text-white font-extrabold block">
               {heroContent.titleHighlight}
             </span>
           </h1>
